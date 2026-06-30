@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Sign up for BeautyStore to access exclusive deals and manage your orders.">
+  <title>Sign Up | BeautyStore</title>
+  <link rel="stylesheet" href="signup.css">
+</head>
+<body>
+  <div class="signup-container">
+    <div class="signup-box">
+      <h1>Create Your Account</h1>
+      <form class="signup-form" id="signup-form" action="login.html" method="get">
+        <div class="form-group">
+          <label for="name">Full Name</label>
+          <input type="text" id="name" name="name" placeholder="Enter your full name" required aria-required="true">
+        </div>
+        <div class="form-group">
+          <label for="email">Email Address</label>
+          <input type="email" id="email" name="email" placeholder="Enter your email" required aria-required="true">
+        </div>
+        <div class="form-group">
+          <label for="password">Password</label>
+          <input type="password" id="password" name="password" placeholder="Enter your password" required aria-required="true" minlength="8">
+        </div>
+        <div class="form-group">
+          <label for="confirm-password">Confirm Password</label>
+          <input type="password" id="confirm-password" name="confirm-password" placeholder="Confirm your password" required aria-required="true">
+          <span class="field-error" id="password-error" role="alert" aria-live="polite"></span>
+        </div>
+        <button type="submit" class="signup-button" id="signup-submit-btn">Sign Up</button>
+      </form>
+      <div class="login-link">
+        <p>Already have an account? <a href="./login.html">Login here</a></p>
+      </div>
+    </div>
+  </div>
+  <script>
+    const form = document.getElementById('signup-form');
+    const passwordInput = document.getElementById('password');
+    const confirmInput = document.getElementById('confirm-password');
+    const passwordError = document.getElementById('password-error');
+
+    function validatePasswords() {
+      if (confirmInput.value && passwordInput.value !== confirmInput.value) {
+        passwordError.textContent = 'Passwords do not match.';
+        confirmInput.setCustomValidity('Passwords do not match.');
+        return false;
+      } else {
+        passwordError.textContent = '';
+        confirmInput.setCustomValidity('');
+        return true;
+      }
+    }
+
+    confirmInput.addEventListener('input', validatePasswords);
+    passwordInput.addEventListener('input', validatePasswords);
+
+    form.addEventListener('submit', (e) => {
+      if (!validatePasswords()) {
+        e.preventDefault();
+        confirmInput.focus();
+      }
+    });
+  </script>
+</body>
+</html>

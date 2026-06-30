@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Login to your BeautyStore account to manage orders and access exclusive offers.">
+  <title>Login | BeautyStore</title>
+  <link rel="stylesheet" href="login.css">
+</head>
+<body>
+  <main class="login-container">
+    <section class="login-box">
+      <h1>Login</h1>
+      <form class="login-form" id="login-form" action="index.html" method="get" autocomplete="on">
+        <div class="form-group">
+          <label for="username">Username</label>
+          <input type="text" id="username" name="username" placeholder="Enter your username" required aria-label="Username">
+        </div>
+        <div class="form-group">
+          <label for="password">Password</label>
+          <input type="password" id="password" name="password" placeholder="Enter your password" required aria-label="Password">
+        </div>
+        <div class="form-group" style="flex-direction: row; align-items: center; gap: 8px;">
+          <input type="checkbox" id="remember-me" name="remember-me" style="width:auto;">
+          <label for="remember-me" style="margin-bottom:0;">Remember Me</label>
+        </div>
+        <button type="submit" class="login-button" id="login-submit-btn">Login</button>
+      </form>
+      <div class="signup-link">
+        <p>Don't have an account? <a href="signup.html">Sign up</a></p>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="BeautyStore - Shop premium beauty products including lipstick, nail polish, eyeshadow, eyeliner, perfume, and more.">
+    <title>Shopping Home | BeautyStore</title>
+    <!-- Google Material Icons -->
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet" />
+    <!-- Google Font: Inter -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <header role="banner" aria-label="Site Header">
+        <div class="header-container">
+            <div class="logo" aria-label="Site Logo">Store</div>
+            <nav class="desktop-nav" role="navigation" aria-label="Primary Navigation">
+                <a href="#home" tabindex="0">Home</a>
+                <a href="#products" tabindex="0">Products</a>
+                <a href="#contact" tabindex="0">Contact</a>
+                <a href="./login.html" class="login-button">Login</a>
+                <a href="./signup.html" class="signup-button">Sign Up</a>
+            </nav>
+            <nav class="breadcrumb" aria-label="Breadcrumb">
+                <span>Home</span>
+                <span class="material-icons" aria-hidden="true">chevron_right</span>
+                <span>Products</span>
+            </nav>
+            <button class="hamburger" aria-label="Open menu" aria-haspopup="true" aria-controls="mobile-menu" aria-expanded="false">
+                <span class="material-icons" aria-hidden="true">menu</span>
+            </button>
+        </div>
+        <div class="mobile-nav-overlay" id="mobile-menu" role="dialog" aria-modal="true" aria-hidden="true">
+            <button class="mobile-nav-close" aria-label="Close menu">
+                <span class="material-icons" aria-hidden="true">close</span>
+            </button>
+            <nav role="navigation" aria-label="Mobile Primary Navigation">
+                <a href="home.html" tabindex="0">Home</a>
+                <a href="products.html" tabindex="0">Products</a>
+                <a href="contact.html" tabindex="0">Contact</a>
+            </nav>
+        </div>
+    </header>
+    <main role="main">
+        <h1 class="page-title" id="products-heading">Products</h1>
+        <section class="products-grid" aria-labelledby="products-heading">
+            
+            <article class="product-card" tabindex="0" aria-label="Lipstick product">
+                <img class="product-image" src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/24cb9c88-eecc-407d-98f6-419688f4c0f2.png" alt="Lipstick with black and gold case" loading="lazy" />
+                <h2 class="product-name">Classic Red Lipstick</h2>
+                <p class="product-description">A vibrant red lipstick with a creamy finish that lasts all day.</p>
+                <div class="product-price">$19.99</div>
+            </article>
+
+            <article class="product-card" tabindex="0" aria-label="Nail polish product">
+                <img class="product-image" src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/5caf21aa-460a-423d-993d-7891e60c75e6.png" alt="Red nail polish bottle" loading="lazy" />
+                <h2 class="product-name">Red Nail Polish</h2>
+                <p class="product-description">Bright red nail polish that dries quickly and resists chipping.</p>
+                <div class="product-price">$9.99</div>
+            </article>
+
+            <article class="product-card" tabindex="0" aria-label="Eyeshadow palette product">
+                <img class="product-image" src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/02749883-4f43-4e6b-9e39-3d8755ac6a0a.png" alt="Eyeshadow palette with neutral colors" loading="lazy" />
+                <h2 class="product-name">Eyeshadow Palette</h2>
+                <p class="product-description">Multi-color eyeshadow palette with smooth, blendable texture.</p>
+                <div class="product-price">$29.99</div>
+            </article>
+
+            <article class="product-card" tabindex="0" aria-label="Eyeliner product">
+                <img class="product-image" src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/797fb9e2-fffd-452d-8d82-b38ba0019c75.png" alt="Black liquid eyeliner with brush" loading="lazy" />
+                <h2 class="product-name">Liquid Eyeliner</h2>
+                <p class="product-description">Precision liquid eyeliner for sharp, long-lasting lines.</p>
+                <div class="product-price">$14.99</div>
+            </article>
+
+            <article class="product-card" tabindex="0" aria-label="Perfume product">
+                <img class="product-image" src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/1fcde00d-cf10-4d47-89d3-96e1c456b93a.png" alt="Elegant perfume bottle" loading="lazy" />
+                <h2 class="product-name">Signature Perfume</h2>
+                <p class="product-description">A delicate, floral scent that evokes elegance and charm.</p>
+                <div class="product-price">$49.99</div>
+            </article>
+
+            <article class="product-card" tabindex="0" aria-label="Powder compact product">
+                <img class="product-image" src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/16d42c7e-9431-4a63-a1f4-10535ee67796.png" alt="Compact powder case with mirror" loading="lazy" />
+                <h2 class="product-name">Compact Powder</h2>
+                <p class="product-description">Lightweight powder to keep your skin matte and flawless.</p>
+                <div class="product-price">$24.99</div>
+            </article>
+
+        </section>
+    </main>
+    <footer role="contentinfo">
+        <div class="footer-container">
+            <div>BeautyStore © 2024. All rights reserved.</div>
+            <div>
+                <a href="#privacy" tabindex="0">Privacy Policy</a> | 
+                <a href="#terms" tabindex="0">Terms of Service</a>
+            </div>
+        </div>
+    </footer>
+        <div class="back-to-top" aria-label="Back to top" tabindex="0">
+            <span class="material-icons" aria-hidden="true">arrow_upward</span>
+        </div>
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="BeautyStore - Premium beauty products for every look. Shop lipstick, nail polish, eyeshadow, and more.">
+    <title>Home | BeautyStore</title>
+    <!-- Google Material Icons -->
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet" />
+    <!-- Google Font: Inter -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+    <style>
+        /* Home page hero section */
+        .hero {
+            background: linear-gradient(135deg, #3f51b5 0%, #7c4dff 100%);
+            color: #fff;
+            text-align: center;
+            padding: 80px 24px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 20px;
+        }
+        .hero h2 {
+            font-size: 2.4rem;
+            font-weight: 700;
+            margin: 0;
+            line-height: 1.2;
+        }
+        .hero p {
+            font-size: 1.1rem;
+            max-width: 540px;
+            margin: 0;
+            opacity: 0.92;
+        }
+        .hero-cta {
+            display: inline-block;
+            background: #fff;
+            color: #3f51b5;
+            font-weight: 600;
+            font-size: 1rem;
+            padding: 14px 32px;
+            border-radius: 50px;
+            margin-top: 8px;
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+            text-decoration: none;
+        }
+        .hero-cta:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 24px rgba(0,0,0,0.2);
+            color: #3f51b5;
+        }
+        .features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 24px;
+            padding: 48px 24px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        .feature-card {
+            background: #fff;
+            border-radius: 12px;
+            padding: 28px 20px;
+            text-align: center;
+            box-shadow: 0 4px 16px rgba(63,81,181,0.10);
+            transition: transform 0.25s ease;
+        }
+        .feature-card:hover {
+            transform: translateY(-4px);
+        }
+        .feature-card .material-icons {
+            font-size: 2.4rem;
+            color: #3f51b5;
+            margin-bottom: 12px;
+        }
+        .feature-card h3 {
+            margin: 0 0 8px;
+            font-size: 1rem;
+            color: #222;
+        }
+        .feature-card p {
+            margin: 0;
+            font-size: 0.87rem;
+            color: #666;
+        }
+    </style>
+</head>
+<body>
+    <header role="banner" aria-label="Site Header">
+        <div class="header-container">
+            <div class="logo" aria-label="Site Logo">Store</div>
+            <nav class="desktop-nav" role="navigation" aria-label="Primary Navigation">
+                <a href="home.html" tabindex="0">Home</a>
+                <a href="products.html" tabindex="0">Products</a>
+                <a href="#contact" tabindex="0">Contact</a>
+                <a href="./login.html" class="login-button">Login</a>
+                <a href="./signup.html" class="signup-button">Sign Up</a>
+            </nav>
+            <nav class="breadcrumb" aria-label="Breadcrumb">
+                <span>Home</span>
+            </nav>
+            <button class="hamburger" aria-label="Open menu" aria-haspopup="true" aria-controls="mobile-menu" aria-expanded="false">
+                <span class="material-icons" aria-hidden="true">menu</span>
+            </button>
+        </div>
+        <div class="mobile-nav-overlay" id="mobile-menu" role="dialog" aria-modal="true" aria-hidden="true">
+            <button class="mobile-nav-close" aria-label="Close menu">
+                <span class="material-icons" aria-hidden="true">close</span>
+            </button>
+            <nav role="navigation" aria-label="Mobile Primary Navigation">
+                <a href="home.html" tabindex="0">Home</a>
+                <a href="products.html" tabindex="0">Products</a>
+                <a href="#contact" tabindex="0">Contact</a>
+            </nav>
+        </div>
+    </header>
+    <main role="main">
+        <!-- Hero Section -->
+        <section class="hero" aria-label="Hero Banner">
+            <h1 style="font-size:1rem;font-weight:500;opacity:0.8;margin:0;letter-spacing:2px;text-transform:uppercase;">BeautyStore</h1>
+            <h2>Beauty That Speaks For Itself</h2>
+            <p>Discover our curated collection of premium cosmetics, fragrances, and skincare — crafted for every look and every occasion.</p>
+            <a href="products.html" class="hero-cta">Shop Now</a>
+        </section>
+
+        <!-- Feature highlights -->
+        <section class="features" aria-label="Why Shop With Us">
+            <div class="feature-card">
+                <span class="material-icons">local_shipping</span>
+                <h3>Free Shipping</h3>
+                <p>Free delivery on all orders over $30.</p>
+            </div>
+            <div class="feature-card">
+                <span class="material-icons">verified</span>
+                <h3>Authentic Products</h3>
+                <p>100% genuine beauty products guaranteed.</p>
+            </div>
+            <div class="feature-card">
+                <span class="material-icons">autorenew</span>
+                <h3>Easy Returns</h3>
+                <p>30-day hassle-free returns policy.</p>
+            </div>
+            <div class="feature-card">
+                <span class="material-icons">support_agent</span>
+                <h3>24/7 Support</h3>
+                <p>Our team is always here to help you.</p>
+            </div>
+        </section>
+
+        <!-- Featured Products Preview -->
+        <h2 class="page-title" id="featured-heading" style="padding: 0 24px;">Featured Products</h2>
+        <section class="products-grid" aria-labelledby="featured-heading" style="padding: 0 24px 48px;">
+            <article class="product-card" tabindex="0" aria-label="Lipstick product">
+                <img class="product-image" src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/24cb9c88-eecc-407d-98f6-419688f4c0f2.png" alt="Lipstick with black and gold case" loading="lazy" />
+                <h3 class="product-name">Classic Red Lipstick</h3>
+                <p class="product-description">A vibrant red lipstick with a creamy finish that lasts all day.</p>
+                <div class="product-price">$19.99</div>
+            </article>
+            <article class="product-card" tabindex="0" aria-label="Eyeshadow palette product">
+                <img class="product-image" src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/02749883-4f43-4e6b-9e39-3d8755ac6a0a.png" alt="Eyeshadow palette with neutral colors" loading="lazy" />
+                <h3 class="product-name">Eyeshadow Palette</h3>
+                <p class="product-description">Multi-color eyeshadow palette with smooth, blendable texture.</p>
+                <div class="product-price">$29.99</div>
+            </article>
+            <article class="product-card" tabindex="0" aria-label="Perfume product">
+                <img class="product-image" src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/1fcde00d-cf10-4d47-89d3-96e1c456b93a.png" alt="Elegant perfume bottle" loading="lazy" />
+                <h3 class="product-name">Signature Perfume</h3>
+                <p class="product-description">A delicate, floral scent that evokes elegance and charm.</p>
+                <div class="product-price">$49.99</div>
+            </article>
+        </section>
+    </main>
+    <footer role="contentinfo" id="contact">
+        <div class="footer-container">
+            <div>BeautyStore © 2024. All rights reserved.</div>
+            <div>
+                <a href="#privacy" tabindex="0">Privacy Policy</a> |
+                <a href="#terms" tabindex="0">Terms of Service</a>
+            </div>
+        </div>
+    </footer>
+    <div class="back-to-top" aria-label="Back to top" tabindex="0">
+        <span class="material-icons" aria-hidden="true">arrow_upward</span>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

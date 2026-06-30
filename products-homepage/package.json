@@ -1,0 +1,26 @@
+{
+  "name": "products-homepage",
+  "version": "1.0.0",
+  "description": "A homepage for displaying products with interactive features.",
+  "main": "src/index.html",
+  "scripts": {
+    "start": "live-server src",
+    "build": "webpack --mode production",
+    "test": "jest"
+  },
+  "keywords": [
+    "products",
+    "homepage",
+    "ecommerce"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "dependencies": {
+    "axios": "^0.21.1"
+  },
+  "devDependencies": {
+    "webpack": "^5.0.0",
+    "webpack-cli": "^4.0.0",
+    "jest": "^26.0.0"
+  }
+}
